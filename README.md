@@ -1,2 +1,3 @@
-# .github
-Naučte se základy češtiny a ukrajinštiny pro běžné životní situace. / Вивчіть основи чеської та української мови для повсякденного життя. / Learn the basics of
+# Movapp
+
+See the [organization profile](profile/README.md) for projects, maintenance and contact information.
