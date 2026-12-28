@@ -28,6 +28,7 @@ Thank you to everyone who wrote, translated, recorded, designed, tested and buil
 | Service | Provider |
 | --- | --- |
 | Maintenance and domain renewals | [RedTag.studio](https://redtag.studio/) maintains Movapp and pays for the domains. |
+| Mobile app distribution | [RedTag.studio](https://redtag.studio/) makes Movapp available on Google Play and the App Store. |
 | Website hosting | [GitHub Pages](https://pages.github.com/) hosts the three sites. |
 | Email | [Email.cz](https://email.cz/) provides email hosting free of charge. |
 
